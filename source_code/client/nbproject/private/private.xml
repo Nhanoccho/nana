@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/AppChat_3/source_code/client/src/videoClient/ClientVideoChatForm.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/Utils/Utils.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/videoClient/VideoClient.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/db/DatabaseConnection.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/Controller/LoginController.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/Controller/RegisterController.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/swing/SendTextPane.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/Model/User.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/icons/image.png</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/emojis/10.gif</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/voiceClient/AudioChannel.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/voiceClient/ClientVoiceChatBroadCastForm.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/voiceClient/ClientVoiceChatForm.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/voiceClient/ErrorVoiceMessage.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/voiceClient/MicThread.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/voiceClient/SoundPacket.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/voiceClient/VoiceClient.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/voiceClient/VoiceMessage.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/swing/MenuButton_1.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/Controller/MessageController.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/client/LoginForm.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/client/Sign_up.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/client/Profile.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/client/MessageStyle.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/client/RoundedBorder.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/client/SoundEffect.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/client/ClientThread.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/client/ReceivingFileThread.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/client/SendingFileThread.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/client/ClientMainForm.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/client/ChatItem.java</file>
+            <file>file:/D:/AppChat_3/source_code/client/src/client/GroupManager.java</file>
+        </group>
+    </open-files>
+</project-private>
